@@ -6,22 +6,9 @@
 
 body {
   font-family: "DM Sans", sans-serif;
-  background-color: #f8f5ef;
+  background-color: white;
   color: #30251e;
   line-height: 1.6;
-}
-
-main {
-  width: 100%;
-  overflow: hidden;
-}
-
-h1,
-h2,
-h3,
-h4 {
-  font-family: "Playfair Display", serif;
-  line-height: 1.2;
 }
 
 button {
